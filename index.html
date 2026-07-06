@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premier University — Sign In / Sign Up</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Hidden radio inputs power the tab switch (pure CSS, no JS) -->
+<input type="radio" name="authTab" id="tabSignin" class="tab-radio" checked>
+<input type="radio" name="authTab" id="tabSignup" class="tab-radio">
+
+<header class="topbar">
+  <div class="brand">
+    <div class="seal">P</div>
+    <div class="brand-text">
+      <span class="name">Premier University</span>
+      <span class="tag">Center of Excellence for Quality Learning</span>
+    </div>
+  </div>
+  <nav class="topnav">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Academics</a>
+    <a href="#">Admission</a>
+    <a href="#">Library</a>
+    <a href="#">Notice Board</a>
+  </nav>
+</header>
+
+<main class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="welcome">
+    <span class="eyebrow">Student Gateway</span>
+    <h1>Welcome to Premier University</h1>
+    <p>One account for every department — sign in or create your student account below.</p>
+  </div>
+
+  <section class="card">
+
+    <div class="tabs">
+      <label for="tabSignin" class="tab-label">Sign In</label>
+      <label for="tabSignup" class="tab-label">Sign Up</label>
+      <div class="tab-indicator"></div>
+    </div>
+
+    <!-- SIGN IN FORM -->
+    <form class="panel panel-signin" action="#" method="post">
+      <h2>Sign in to continue</h2>
+      <p class="sub">Enter your student credentials to reach your dashboard.</p>
+
+      <div class="field">
+        <label for="siEmail">Student email or ID</label>
+        <input type="text" id="siEmail" name="siEmail" placeholder="you@premier.edu.bd" required>
+      </div>
+
+      <div class="field">
+        <label for="siPass">Password</label>
+        <input type="password" id="siPass" name="siPass" placeholder="Enter your password" required>
+      </div>
+
+      <div class="row-between">
+        <label class="check"><input type="checkbox" name="remember"> Keep me signed in</label>
+        <a href="#" class="link">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="cta">Sign In</button>
+
+      <div class="divider">or continue with</div>
+      <div class="socials">
+        <button type="button" class="social fb">Facebook</button>
+        <button type="button" class="social gg">Google</button>
+      </div>
+
+      <p class="switch-line">New here? <label for="tabSignup" class="link-label">Create an account</label></p>
+    </form>
+
+    <!-- SIGN UP FORM -->
+    <form class="panel panel-signup" action="#" method="post">
+      <h2>Create your account</h2>
+      <p class="sub">Register with your university email to get started.</p>
+
+      <div class="field">
+        <label for="suName">Full name</label>
+        <input type="text" id="suName" name="suName" placeholder="As per admission form" required>
+      </div>
+
+      <div class="field">
+        <label for="suEmail">Email address</label>
+        <input type="email" id="suEmail" name="suEmail" placeholder="you@premier.edu.bd" required>
+      </div>
+
+      <div class="field">
+        <label for="suPass">Create password</label>
+        <input type="password" id="suPass" name="suPass" placeholder="At least 8 characters" required>
+      </div>
+
+      <button type="submit" class="cta">Create Account</button>
+
+      <div class="divider">or continue with</div>
+      <div class="socials">
+        <button type="button" class="social fb">Facebook</button>
+        <button type="button" class="social gg">Google</button>
+      </div>
+
+      <p class="switch-line">Already a student? <label for="tabSignin" class="link-label">Sign in instead</label></p>
+    </form>
+
+  </section>
+</main>
+
+<footer class="footline">© 2026 Premier University · Chattogram, Bangladesh</footer>
+
+</body>
+</html>
